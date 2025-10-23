@@ -1,10 +1,10 @@
 # Clustering Analysis: K-means and Spectral Clustering
 
 <p align="left">
-  <img src="spherical_clustering_on_sample_data.png" alt="Spectral Clustering Shells" width="85%">
+  <img src="spectral_clustering_on_sample_data.jpg" alt="Spectral Clustering Shells" width="85%">
 </p>
 <p align="center">
-  <img src="cocentric_cluster.png" alt="Concentric Clusters" width="45%">
+  <img src="cocentric_cluster.jpg" alt="Concentric Clusters" width="45%">
 </p>
 
 This project explores how **K-means** and **Spectral Clustering** behave when cluster separation decreases and geometry becomes non-spherical.  
